@@ -1,6 +1,6 @@
 # Go-Notes
 
-Aplicação criada para a disciplina de Sistemas Operativos 25/26.
+Aplicação criada para a disciplina de Sistemas Operativos.
 
 ## Configuração inicial
 
